@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search</title>
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <center>
+    <h2>Search Files</H2>
+</center>
+    
+<center>
+    <nav>
+        
+    <a href="index.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="Upload.html">UPLOAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="Search.html">SEARCH</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="About.html">ABOUT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="Contact.html">CONTACT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </nav>
+    </center>
+    
+<p><i>Find subject, personal and archival records in seconds.</i></p>
+
+<div class="card">
+    
+<h4>Subject Files</h4>
+    
+    <form>
+        <label for="sb"><b>Category Type:</b></label>
+        <select name="sb" id="sb">
+            <option value="Medical">Medical</option>
+            <option value="T&M">Transport and Maintenance</option>
+            <option value="CTCM">CTCM Bills</option>
+            <option value="IP">Imprest</option>
+            <option value="PF">Provident Fund</option>
+            <option value="CM">Cocoa Mutual</option>
+            <option value="leave">Leave</option>
+            <option value="T&D">Training & Development</option>
+            <option value="AA">Annual Appraisal</option>
+            <option value="F">Finance</option>
+</select>
+<br><br>
+<label for="yr">Year:</label>
+<input type="number" id="yr" name="Year" placeholder="MM/DD/YY">
+
+<label for="kw"><strong>Any Keyword:</strong></label>
+<input type="text or number" id="kw" name="Any Keyword" placeholder="keyword ?">
+
+<br><br>
+<input type="submit" value="Search"> <input type="submit" value="Print">
+   
+</div>
+
+<div class="card">
+     <!--Personal Files-->
+    <h4>Personal Files</h4>
+
+    <form>
+        <label for="SI">Staff ID</label>
+        <input type="number" id="SI" name="SI" placeholder="00213" required>
+        <br><br>
+        <label for="pf"><b>Category Type:</b></label>
+        <select name="pf" id="pf" required>
+            <option value="AL">Appointment Letters</option>
+            <option value="md">Medical</option>
+            <option value="cv">CV/RESUME</option>
+            <option value="PS">Payslips</option>
+            <option value="lo">Loans</option>
+            <option value="ph">Photos</option>
+            <option value="leave">Leave</option>
+            <option value="AA">Annual Appraisal</option>
+            
+</select>
+<br><br>
+<div class="card">
+<label for="kw"><strong>Any Keyword</strong></label>
+<input type="text or number" id="kw" name="Any Keyword" placeholder="keyword ?">
+</div>
+<br><br>
+<input type="submit" value="Search"> <input type="submit" value="Print">
+   
+</div>
+</div>
+    </form>
+
+
+
+
+</body>
+
+</html>
